@@ -23,4 +23,7 @@
     "python.analysis.typeCheckingMode": "standard",
     "python.analysis.diagnosticMode": "workspace",
     "python.analysis.exclude": ["src/"],
+    // The image has two Pythons: /usr/local/bin/python3 (pip installs here) and Alpine's
+    // /usr/bin/python3 (pulled in by unit-python3, no project packages).
+    "python.defaultInterpreterPath": "/usr/local/bin/python3",
 }
