@@ -10,6 +10,8 @@ which is published on ReadTheDocs. "Schema" is the
 
 - Schema 0.9.19: poverty_rate `mpi_product_constraint` tolerance loosened from 0.0001 to 0.001
 - asyncpg 0.32 (Python 3.14 wheels), ua-parser 1.0.2
+- fastapi 0.165 (Starlette 1.x), uvicorn 0.55, python-json-logger 4.2, email_validator 2.4, mixpanel 5.6
+- NGINX Unit config sets `"home": "/usr/local"`, needed with unit-python3 1.37.1+ (otherwise `No module named 'fastapi'`)
 
 ## [0.9.15](https://github.com/OCHA-DAP/hdx-hapi/releases/tag/0.9.15) - 2026-10-07
 
