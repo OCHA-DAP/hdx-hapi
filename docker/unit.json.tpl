@@ -7,6 +7,7 @@
     "applications": {
         "hapi": {
             "type": "python 3.14",
+            "home": "/usr/local",
             "threads": 1,
             "processes": {
                 "max": ${UNITD_MAX_WORKERS},
